@@ -27,6 +27,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | **DocuMind** 🚧 *In progress* | RAG chatbot: upload a PDF, ask in Bangla or English, get answers with source page numbers | Python · LangChain · Gemini API · ChromaDB · Streamlit |
+| **Agent Village** 🚧 *In progress* | A team of AI agents for my workstation: manage websites, support AI/ML learning, content creation and academic deadlines | Python · Go |
 | [**drakon**](https://github.com/abs-rio09/drakon) | Premium dark collectible & lifestyle e-commerce shop for Bangladesh | TypeScript · React · Vite · Go · PostgreSQL |
 | [**QuickServe**](https://github.com/abs-rio09/QuickServe) | On-demand home maintenance & repair platform with customer, provider and admin panels (team project) | PHP · MySQL |
 | [**Task-Scheduler**](https://github.com/abs-rio09/Task-Scheduler) | Priority & deadline-based task scheduling app that assigns tasks to time slots | C · C++ |
