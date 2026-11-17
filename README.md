@@ -31,7 +31,6 @@
 | [**QuickServe**](https://github.com/abs-rio09/QuickServe) | On-demand home maintenance & repair platform with customer, provider and admin panels (team project) | PHP · MySQL |
 | [**Task-Scheduler**](https://github.com/abs-rio09/Task-Scheduler) | Priority & deadline-based task scheduling app that assigns tasks to time slots | C · C++ |
 | [**matrix-lab**](https://github.com/abs-rio09/matrix-lab) | Small, bounds-checked matrix calculator in C, tested with Python `unittest` | C · Python |
-| [**C-Programming**](https://github.com/abs-rio09/C-Programming) | Learn C with me — practice programs and notes | C |
 
 ---
 
