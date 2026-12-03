@@ -9,10 +9,6 @@
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-orange?style=for-the-badge" alt="Open to Opportunities"/>
 </p>
 
-<p align="center">
-  <img src="pro-avatar-calm.gif" width="180" alt="avatar">
-</p>
-
 ---
 
 ## 🧑‍💻 About Me
