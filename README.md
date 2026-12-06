@@ -70,4 +70,25 @@
 
 ---
 
+## 📊 GitHub Engineering Stats
+
+<p align="center">
+  <a href="https://github.com/abs-rio09">
+    <img height="190" src="https://streak-stats.demolab.com?user=abs-rio09&background=0D1117&border=30363D&stroke=30363D&ring=00D4FF&fire=00D4FF&currStreakNum=FFFFFF&currStreakLabel=00D4FF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=6" alt="GitHub streak stats"/>
+  </a>
+  <a href="https://github.com/abs-rio09?tab=repositories">
+    <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abs-rio09&layout=compact&langs_count=8&custom_title=Technology%20Footprint&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&border_radius=6&card_width=400" alt="Top languages"/>
+  </a>
+</p>
+
+## 📈 Contribution Analytics
+
+<p align="center">
+  <a href="https://github.com/abs-rio09">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abs-rio09&custom_title=Abu%20Bakkar%20Siddik%27s%20Contribution%20Graph&bg_color=0D1117&color=C9D1D9&title_color=C9D1D9&line=00D4FF&point=FFFFFF&area=true&area_color=00D4FF&hide_border=false&radius=6" alt="Contribution graph"/>
+  </a>
+</p>
+
+---
+
 <p align="center"><i>"Learning by building — one project at a time."</i></p>
