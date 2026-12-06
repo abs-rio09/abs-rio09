@@ -9,13 +9,6 @@
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-orange?style=for-the-badge" alt="Open to Opportunities"/>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abs-rio09&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/abs-rio09?tab=followers">
-    <img src="https://img.shields.io/github/followers/abs-rio09?label=Followers&logo=github&style=for-the-badge&labelColor=555555&color=0D1117" alt="GitHub followers"/>
-  </a>
-</p>
-
 ---
 
 ## 🧑‍💻 About Me
