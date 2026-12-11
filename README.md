@@ -1,5 +1,5 @@
 <h1 align="center">Assalamualaikum 👋, I'm Abu Bakkar Siddik</h1>
-<h3 align="center">Software Developer · CSE Student · AI/ML & Full-Stack Web</h3>
+<h3 align="center">Software Developer · CSE Student · Full-Stack Web & Applied AI for Bangladeshi businesses</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abubakkar09">
@@ -13,59 +13,80 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Computer Science & Engineering student (degree in progress)
-- 💡 Interests: **AI/ML & Generative AI**, **NLP**, **full-stack web development**, **network security**
-- 🔭 Currently building **DocuMind** — a bilingual (Bangla + English) PDF Q&A chatbot that cites source pages
-- 🌱 Learning: LLMs, RAG, embeddings, prompt engineering
-- 🐧 Daily driver: Ubuntu Linux, terminal-first workflow
-- 💬 Ask me about: C programming, data structures, building web apps end-to-end
+I build web apps and AI tools that solve everyday problems for small businesses in Bangladesh:
+F-commerce shops, service bookings and Bangla-speaking customers.
+
+- 🎓 B.Sc. in Computer Science & Engineering, Green University of Bangladesh (in progress)
+- 🛒 Shipped a live e-commerce shop (**DRAKON**) with a Go API, React frontend and Cash on Delivery checkout
+- 🤖 Building Bangla-first AI: a Messenger sales bot (164 tests) and a PDF Q&A chatbot that cites its sources
+- 🧱 Strong low-level base: C, data structures, Linux namespaces and cgroups
+- 🐧 Daily driver: Ubuntu Linux, terminal-first, Git for everything
+- 💬 Ask me about: C, data structures, RAG chatbots, building a web app end to end
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-| Project | Description | Tech |
+### Web & E-commerce
+
+| Project | What it does | Tech |
 |---|---|---|
-| **DocuMind** 🚧 *In progress* | RAG chatbot: upload a PDF, ask in Bangla or English, get answers with source page numbers | Python · LangChain · Gemini API · ChromaDB · Streamlit |
-| **Agent Village** 🚧 *In progress* | A team of AI agents for my workstation: manage websites, support AI/ML learning, content creation and academic deadlines | Python · Go |
-| [**drakon**](https://github.com/abs-rio09/drakon) | Premium dark collectible & lifestyle e-commerce shop for Bangladesh | TypeScript · React · Vite · Go · PostgreSQL |
-| [**QuickServe**](https://github.com/abs-rio09/QuickServe) | On-demand home maintenance & repair platform with customer, provider and admin panels (team project) | PHP · MySQL |
-| [**Task-Scheduler**](https://github.com/abs-rio09/Task-Scheduler) | Priority & deadline-based task scheduling app that assigns tasks to time slots | C · C++ |
-| [**matrix-lab**](https://github.com/abs-rio09/matrix-lab) | Small, bounds-checked matrix calculator in C, tested with Python `unittest` | C · Python |
+| [**DRAKON**](https://github.com/abs-rio09/drakon) · [live](https://drakon.abubakkar.workers.dev) | Dark collectible & lifestyle shop for Bangladesh: catalog, Cash on Delivery orders, order tracking and an admin panel | TypeScript · React · Vite · Tailwind · Go · PostgreSQL · Cloudflare Workers · Render · Neon |
+| [**FabRove**](https://github.com/abs-rio09/fabrove-site) | Women's clothing shop with live search, AJAX cart, wishlist, bKash/Nagad/Rocket + COD checkout and a hardened WordPress setup | WordPress · WooCommerce · PHP · MariaDB · Docker · Cloudflare Tunnel |
+| [**QuickServe**](https://github.com/abs-rio09/QuickServe) | On-demand home repair platform with customer, provider and admin panels (team project) | PHP · MySQL · JavaScript |
+| [**WeddingBook BD**](https://github.com/abs-rio09/weddingbook-bd) 🚧 | Book individual wedding service professionals instead of full packages; documented architecture, issue-driven roadmap | Next.js · TypeScript · Supabase |
+
+### AI & Automation
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**Bangla Sales Chatbot**](https://github.com/abs-rio09/bangla-sales-chatbot) 🚧 | Messenger sales assistant for F-commerce sellers; understands Bangla, Banglish and English. 164 tests, 79–99% accuracy on held-out question sets | Python · FastAPI · PostgreSQL + pgvector · Redis · Docker |
+| [**DocuMind**](https://github.com/abs-rio09/DocuMind) | RAG chatbot: upload a PDF, ask in Bangla or English, get grounded answers with page citations | Python · LangChain · Gemini API · ChromaDB · Streamlit |
+| [**AI Agent Village**](https://github.com/abs-rio09/ai-agent-village) 🚧 | Local-first control center for a personal team of AI agents: chat home, task queue, approvals, audit log, local Ollama brain | Python · FastAPI · React 19 · TypeScript · SQLite |
+
+### Systems & Core CS
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**MicroBox**](https://github.com/abs-rio09/microbox) | Lightweight Linux container sandbox: PID/UTS/network namespaces, chroot, cgroup v2 memory/CPU/pids limits (OS Lab) | Bash · Linux · cgroups |
+| [**matrix-lab**](https://github.com/abs-rio09/matrix-lab) | Bounds-checked matrix calculator (add, multiply, transpose, determinant), Valgrind and sanitizer clean, 21 tests in CI | C11 · Make · Python `unittest` · GitHub Actions |
+| [**Task-Scheduler**](https://github.com/abs-rio09/Task-Scheduler) | Priority and deadline based scheduler that fits tasks into time slots; CLI and Qt GUI | C · C++ · Qt 5 |
+
+🚧 = in active development
 
 ---
 
 ## 🛠️ Tech Stack
 
-**AI / ML**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
-![JupyterLab](https://img.shields.io/badge/JupyterLab-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,go,php,html,css&perline=10" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,go,ts,js,php,java,bash,html,css&perline=11" alt="Languages"/>
 </p>
 
-**Frameworks & Databases**
+**Web, Backend & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,django,androidstudio,mysql,postgres,mongodb&perline=10" alt="Frameworks and Databases"/>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,fastapi,django,wordpress,postgres,mysql,sqlite,redis,mongodb,supabase&perline=13" alt="Frameworks and Databases"/>
 </p>
+
+**AI / ML**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![JupyterLab](https://img.shields.io/badge/JupyterLab-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,linux,ubuntu,latex&perline=10" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,githubactions,docker,cloudflare,vscode,figma,latex&perline=10" alt="Tools"/>
 </p>
 
 ---
@@ -90,4 +111,3 @@
 ---
 
 <p align="center"><i>"Learning by building — one project at a time."</i></p>
-
