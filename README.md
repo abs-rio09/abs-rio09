@@ -2,6 +2,10 @@
 <h3 align="center">Software Developer · CSE Student · Full-Stack Web & Applied AI for Bangladeshi businesses</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=620&lines=C+%26+data+structures+at+the+core;Full-stack+web+apps+for+Bangladeshi+businesses;Bangla-first+AI%3A+RAG+%26+chatbots;Ubuntu+%C2%B7+terminal-first+%C2%B7+Git+for+everything" alt="Typing intro"/>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/abubakkar09">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -21,6 +25,7 @@ F-commerce shops, service bookings and Bangla-speaking customers.
 - 🤖 Building Bangla-first AI: a Messenger sales bot (164 tests) and a PDF Q&A chatbot that cites its sources
 - 🧱 Strong low-level base: C, data structures, Linux namespaces and cgroups
 - 🐧 Daily driver: Ubuntu Linux, terminal-first, Git for everything
+- 🌱 Learning now: Python for AI/ML ([notes & practice](https://github.com/abs-rio09/python-ai-ml)), data mining and classic machine learning
 - 💬 Ask me about: C, data structures, RAG chatbots, building a web app end to end
 
 ---
@@ -41,6 +46,7 @@ F-commerce shops, service bookings and Bangla-speaking customers.
 | Project | What it does | Tech |
 |---|---|---|
 | [**Bangla Sales Chatbot**](https://github.com/abs-rio09/bangla-sales-chatbot) 🚧 | Messenger sales assistant for F-commerce sellers; understands Bangla, Banglish and English. 164 tests, 79–99% accuracy on held-out question sets | Python · FastAPI · PostgreSQL + pgvector · Redis · Docker |
+| [**Sales Insight**](https://github.com/abs-rio09/sales-insight) 🚧 | Sales analytics SaaS for small Bangladeshi businesses: CSV import and cleaning, exact BDT KPIs, product rankings, forecasts and market-basket analysis, Bangla/English dashboard | Python · FastAPI · Next.js · TypeScript · Data Mining |
 | [**DocuMind**](https://github.com/abs-rio09/DocuMind) | RAG chatbot: upload a PDF, ask in Bangla or English, get grounded answers with page citations | Python · LangChain · Gemini API · ChromaDB · Streamlit |
 | [**AI Agent Village**](https://github.com/abs-rio09/ai-agent-village) 🚧 | Local-first control center for a personal team of AI agents: chat home, task queue, approvals, audit log, local Ollama brain | Python · FastAPI · React 19 · TypeScript · SQLite |
 
@@ -109,5 +115,20 @@ F-commerce shops, service bookings and Bangla-speaking customers.
 </p>
 
 ---
+
+## 🔭 Currently Working On
+
+- **Sales Insight**: building the import, cleaning and KPI pipeline issue by issue
+- **WeddingBook BD**: bilingual (Bangla/English) UI and the booking flow on Supabase
+- **Bangla Sales Chatbot**: making replies feel more natural for real customers
+
+---
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abubakkar09"><img src="https://img.shields.io/badge/LinkedIn-abubakkar09-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/abs-rio09?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All%20repositories-181717?style=flat-square&logo=github&logoColor=white" alt="All repositories"/></a>
+</p>
 
 <p align="center"><i>"Learning by building — one project at a time."</i></p>
