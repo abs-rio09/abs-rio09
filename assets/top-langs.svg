@@ -3,19 +3,19 @@
 <text x="22" y="38" fill="#FFFFFF" font-size="18" font-weight="600">Technology Footprint</text>
 <clipPath id="bar"><rect x="22" y="58" width="316" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="22.00" y="58" width="111.41" height="9" fill="#3178c6"/>
-<rect x="132.91" y="58" width="82.05" height="9" fill="#3572A5"/>
-<rect x="214.46" y="58" width="42.38" height="9" fill="#00ADD8"/>
-<rect x="256.34" y="58" width="30.48" height="9" fill="#4F5D95"/>
-<rect x="286.32" y="58" width="15.45" height="9" fill="#336790"/>
-<rect x="301.27" y="58" width="8.06" height="9" fill="#663399"/>
-<rect x="308.83" y="58" width="6.73" height="9" fill="#427819"/>
-<rect x="315.06" y="58" width="23.44" height="9" fill="#8B949E"/>
+<rect x="22.00" y="58" width="111.38" height="9" fill="#3178c6"/>
+<rect x="132.88" y="58" width="82.03" height="9" fill="#3572A5"/>
+<rect x="214.41" y="58" width="42.37" height="9" fill="#00ADD8"/>
+<rect x="256.28" y="58" width="30.48" height="9" fill="#4F5D95"/>
+<rect x="286.26" y="58" width="15.45" height="9" fill="#336790"/>
+<rect x="301.20" y="58" width="8.06" height="9" fill="#663399"/>
+<rect x="308.77" y="58" width="6.73" height="9" fill="#427819"/>
+<rect x="314.99" y="58" width="23.51" height="9" fill="#8B949E"/>
 </g>
 <circle cx="27.0" cy="92" r="5" fill="#3178c6"/>
-<text x="38.0" y="96" fill="#C9D1D9" font-size="12">TypeScript 35.10%</text>
+<text x="38.0" y="96" fill="#C9D1D9" font-size="12">TypeScript 35.09%</text>
 <circle cx="185.0" cy="92" r="5" fill="#3572A5"/>
-<text x="196.0" y="96" fill="#C9D1D9" font-size="12">Python 25.81%</text>
+<text x="196.0" y="96" fill="#C9D1D9" font-size="12">Python 25.80%</text>
 <circle cx="27.0" cy="116" r="5" fill="#00ADD8"/>
 <text x="38.0" y="120" fill="#C9D1D9" font-size="12">Go 13.25%</text>
 <circle cx="185.0" cy="116" r="5" fill="#4F5D95"/>
@@ -27,5 +27,5 @@
 <circle cx="27.0" cy="164" r="5" fill="#427819"/>
 <text x="38.0" y="168" fill="#C9D1D9" font-size="12">Makefile 1.97%</text>
 <circle cx="185.0" cy="164" r="5" fill="#8B949E"/>
-<text x="196.0" y="168" fill="#C9D1D9" font-size="12">Other 7.26%</text>
+<text x="196.0" y="168" fill="#C9D1D9" font-size="12">Other 7.28%</text>
 </svg>
