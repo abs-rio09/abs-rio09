@@ -3,29 +3,29 @@
 <text x="22" y="38" fill="#FFFFFF" font-size="18" font-weight="600">Technology Footprint</text>
 <clipPath id="bar"><rect x="22" y="58" width="316" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="22.00" y="58" width="97.37" height="9" fill="#e34c26"/>
-<rect x="118.87" y="58" width="82.38" height="9" fill="#3178c6"/>
-<rect x="200.75" y="58" width="54.45" height="9" fill="#3572A5"/>
-<rect x="254.70" y="58" width="32.39" height="9" fill="#00ADD8"/>
-<rect x="286.59" y="58" width="20.34" height="9" fill="#4F5D95"/>
-<rect x="306.43" y="58" width="10.39" height="9" fill="#336790"/>
-<rect x="316.32" y="58" width="5.97" height="9" fill="#663399"/>
-<rect x="321.79" y="58" width="16.71" height="9" fill="#8B949E"/>
+<rect x="22.00" y="58" width="96.58" height="9" fill="#e34c26"/>
+<rect x="118.08" y="58" width="83.36" height="9" fill="#3178c6"/>
+<rect x="200.94" y="58" width="54.00" height="9" fill="#3572A5"/>
+<rect x="254.44" y="58" width="33.01" height="9" fill="#00ADD8"/>
+<rect x="286.95" y="58" width="20.17" height="9" fill="#4F5D95"/>
+<rect x="306.62" y="58" width="10.31" height="9" fill="#336790"/>
+<rect x="316.43" y="58" width="5.94" height="9" fill="#663399"/>
+<rect x="321.87" y="58" width="16.63" height="9" fill="#8B949E"/>
 </g>
 <circle cx="27.0" cy="92" r="5" fill="#e34c26"/>
-<text x="38.0" y="96" fill="#C9D1D9" font-size="12">HTML 30.65%</text>
+<text x="38.0" y="96" fill="#C9D1D9" font-size="12">HTML 30.40%</text>
 <circle cx="185.0" cy="92" r="5" fill="#3178c6"/>
-<text x="196.0" y="96" fill="#C9D1D9" font-size="12">TypeScript 25.91%</text>
+<text x="196.0" y="96" fill="#C9D1D9" font-size="12">TypeScript 26.22%</text>
 <circle cx="27.0" cy="116" r="5" fill="#3572A5"/>
-<text x="38.0" y="120" fill="#C9D1D9" font-size="12">Python 17.07%</text>
+<text x="38.0" y="120" fill="#C9D1D9" font-size="12">Python 16.93%</text>
 <circle cx="185.0" cy="116" r="5" fill="#00ADD8"/>
-<text x="196.0" y="120" fill="#C9D1D9" font-size="12">Go 10.09%</text>
+<text x="196.0" y="120" fill="#C9D1D9" font-size="12">Go 10.29%</text>
 <circle cx="27.0" cy="140" r="5" fill="#4F5D95"/>
-<text x="38.0" y="144" fill="#C9D1D9" font-size="12">PHP 6.28%</text>
+<text x="38.0" y="144" fill="#C9D1D9" font-size="12">PHP 6.23%</text>
 <circle cx="185.0" cy="140" r="5" fill="#336790"/>
-<text x="196.0" y="144" fill="#C9D1D9" font-size="12">PLpgSQL 3.13%</text>
+<text x="196.0" y="144" fill="#C9D1D9" font-size="12">PLpgSQL 3.10%</text>
 <circle cx="27.0" cy="164" r="5" fill="#663399"/>
-<text x="38.0" y="168" fill="#C9D1D9" font-size="12">CSS 1.73%</text>
+<text x="38.0" y="168" fill="#C9D1D9" font-size="12">CSS 1.72%</text>
 <circle cx="185.0" cy="164" r="5" fill="#8B949E"/>
-<text x="196.0" y="168" fill="#C9D1D9" font-size="12">Other 5.13%</text>
+<text x="196.0" y="168" fill="#C9D1D9" font-size="12">Other 5.11%</text>
 </svg>
